@@ -3505,13 +3505,14 @@
       "theme": "abstracts",
       "size": "32 x 24 in · 81 x 61 cm",
       "medium": "Acrylic on canvas",
-      "painted": "May 2024",
+      "painted": "September 2023",
       "remarks": "",
       "sold": true,
       "price": null,
       "buyUrl": "",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
@@ -3556,12 +3557,11 @@
             "ASIA": "https://buy.stripe.com/bJe00j6q9glMfrT7vOfIz25",
             "ME": "https://buy.stripe.com/3cI14n7udfhIbbD4jCfIz26"
           }
-        },
-        "available": true
+        }
       },
-      "image": "images/golden-reflection-mwsmqwlg.jpg",
-      "thumb": "images/thumbs/golden-reflection-mwsmqwlg.jpg",
-      "ratio": 1.3158,
+      "image": "images/golden-reflection-mx3ts5gp.jpg",
+      "thumb": "images/thumbs/golden-reflection-mx3ts5gp.jpg",
+      "ratio": 1.3516,
       "wm": 1,
       "keywords": [
         "gold",
