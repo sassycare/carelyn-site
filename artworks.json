@@ -1,11 +1,9 @@
 {
   "banner": [
     "together-by-the-water",
-    "under-the-umbrella",
     "by-the-lighthouse",
     "autumn-piano",
     "quiet-morning",
-    "puddle-days",
     "moonrise",
     "wedding-day",
     "bantayan-island",
@@ -13,81 +11,6 @@
     "kite-weather"
   ],
   "paintings": [
-    {
-      "id": "under-the-umbrella",
-      "title": "Under the Umbrella",
-      "theme": "signature",
-      "size": "20 x 24 in · 51 x 61 cm",
-      "medium": "Acrylic on canvas",
-      "painted": "March 2023",
-      "remarks": "",
-      "sold": true,
-      "price": null,
-      "buyUrl": "",
-      "description": "",
-      "prints": {
-        "size": "",
-        "price": null,
-        "buyUrl": "",
-        "links": {
-          "A5": {
-            "AU": "https://buy.stripe.com/5kQaEXcOxfhI93v5nGfIB17",
-            "NZ": "https://buy.stripe.com/8x25kD4i1edE3Jb03mfIB18",
-            "NA": "https://buy.stripe.com/dRmfZh15Pb1sa7z6rKfIB19",
-            "EAS": "https://buy.stripe.com/6oUaEX4i1edEenPbM4fIB1a",
-            "ASIA": "https://buy.stripe.com/6oU3cvbKtedEenP3fyfIB1b",
-            "ME": "https://buy.stripe.com/5kQ7sL8yh3z0a7zdUcfIB1c"
-          },
-          "A4": {
-            "AU": "https://buy.stripe.com/14A9ATaGp1qS1B3aI0fIB1d",
-            "NZ": "https://buy.stripe.com/eVq9AT15P5H8enP17qfIB1e",
-            "NA": "https://buy.stripe.com/7sY5kD5m55H86Vn2bufIB1f",
-            "EAS": "https://buy.stripe.com/00wfZh15P0mOgvX9DWfIB1g",
-            "ASIA": "https://buy.stripe.com/5kQ7sLcOx5H80wZ2bufIB1h",
-            "ME": "https://buy.stripe.com/4gM14n7ud1qSa7z7vOfIB1i"
-          },
-          "A3": {
-            "AU": "https://buy.stripe.com/5kQdR9dSBb1sa7zeYgfIB1j",
-            "NZ": "https://buy.stripe.com/9B69ATbKt7PgbbDg2kfIB1k",
-            "NA": "https://buy.stripe.com/28E3cv7ud9XogvX17qfIB1l",
-            "EAS": "https://buy.stripe.com/4gMcN5dSBb1s93v3fyfIB1m",
-            "ASIA": "https://buy.stripe.com/eVqeVdcOx5H80wZ7vOfIB1n",
-            "ME": "https://buy.stripe.com/fZu5kDaGp0mO6VncQ8fIB1o"
-          },
-          "A2": {
-            "AU": "https://buy.stripe.com/eVq9ATbKt2uWfrT6rKfIB1p",
-            "NZ": "https://buy.stripe.com/bJecN53dX6Lc7Zr9DWfIB1q",
-            "NA": "https://buy.stripe.com/6oU6oH3dX7PgbbD5nGfIB1r",
-            "EAS": "https://buy.stripe.com/8x2eVdg0Jb1s0wZ7vOfIB1s",
-            "ASIA": "https://buy.stripe.com/8x2eVdbKt3z093v9DWfIB1t",
-            "ME": "https://buy.stripe.com/00w5kD9Clc5w6Vng2kfIB1u"
-          },
-          "A1": {
-            "AU": "https://buy.stripe.com/aFacN5eWFb1s7ZraI0fIt2B",
-            "NZ": "https://buy.stripe.com/aFadR901L5H8enP6rKfIt2C",
-            "NA": "https://buy.stripe.com/7sYaEX7ud6Lc0wZg2kfIt2D",
-            "EAS": "https://buy.stripe.com/bJedR94i1b1scfH6rKfIt2E",
-            "ASIA": "https://buy.stripe.com/bJe5kDg0J1qS4Nf03mfIt2F",
-            "ME": "https://buy.stripe.com/bJeaEX5m5fhIbbD03mfIt2G"
-          }
-        },
-        "available": true
-      },
-      "image": "images/under-the-umbrella-mwsmqwlg.jpg",
-      "thumb": "images/thumbs/under-the-umbrella-mwsmqwlg.jpg",
-      "ratio": 0.83,
-      "wm": 1,
-      "keywords": [
-        "rain",
-        "umbrella",
-        "children",
-        "cat",
-        "sea",
-        "blue",
-        "red",
-        "swimming"
-      ]
-    },
     {
       "id": "together-by-the-water",
       "title": "Together by the Water",
@@ -385,81 +308,6 @@
         "bedroom",
         "gold",
         "dreamy"
-      ]
-    },
-    {
-      "id": "puddle-days",
-      "title": "Puddle Days",
-      "theme": "signature",
-      "size": "24 x 20 in · 61 x 51 cm",
-      "medium": "Acrylic on canvas",
-      "painted": "March 2023",
-      "remarks": "",
-      "sold": true,
-      "price": null,
-      "buyUrl": "",
-      "description": "",
-      "prints": {
-        "size": "",
-        "price": null,
-        "buyUrl": "",
-        "links": {
-          "A5": {
-            "AU": "https://buy.stripe.com/5kQ8wP8yh7PgbbDeYgfIB33",
-            "NZ": "https://buy.stripe.com/6oU9AT8yh4D43Jb2bufIB34",
-            "NA": "https://buy.stripe.com/cNicN58yh0mO4Nf4jCfIB35",
-            "EAS": "https://buy.stripe.com/fZueVd29T9XocfH3fyfIB36",
-            "ASIA": "https://buy.stripe.com/28E8wPbKt9XodjLcQ8fIB37",
-            "ME": "https://buy.stripe.com/eVq3cveWF5H82F7g2kfIB38"
-          },
-          "A4": {
-            "AU": "https://buy.stripe.com/dRm14n7udb1s0wZ5nGfIB39",
-            "NZ": "https://buy.stripe.com/7sY6oHdSB9Xo3Jb6rKfIB3a",
-            "NA": "https://buy.stripe.com/00w8wP5m52uW0wZ03mfIB3b",
-            "EAS": "https://buy.stripe.com/3cI5kD5m57Pg6VncQ8fIB3c",
-            "ASIA": "https://buy.stripe.com/eVqeVdg0J1qS5RjeYgfIB3d",
-            "ME": "https://buy.stripe.com/00w8wP9Cl5H893vdUcfIB3e"
-          },
-          "A3": {
-            "AU": "https://buy.stripe.com/5kQ3cv01L3z01B35nGfIB3f",
-            "NZ": "https://buy.stripe.com/aFaaEX3dX7Pg3Jb3fyfIB3g",
-            "NA": "https://buy.stripe.com/28E6oH6q9c5wa7z3fyfIB3h",
-            "EAS": "https://buy.stripe.com/aFa5kD4i16Lc93vcQ8fIB3i",
-            "ASIA": "https://buy.stripe.com/aFadR99Cl5H82F75nGfIB3j",
-            "ME": "https://buy.stripe.com/eVqaEX9Cl2uWdjL6rKfIB3k"
-          },
-          "A2": {
-            "AU": "https://buy.stripe.com/7sY3cv3dXedEa7zeYgfIB3l",
-            "NZ": "https://buy.stripe.com/7sYcN515PedE2F73fyfIB3m",
-            "NA": "https://buy.stripe.com/6oU6oHg0J8Tk93vg2kfIB3n",
-            "EAS": "https://buy.stripe.com/dRm28r5m5b1s5RjaI0fIB3o",
-            "ASIA": "https://buy.stripe.com/eVqeVdg0J7Pg2F79DWfIB3p",
-            "ME": "https://buy.stripe.com/6oUaEX6q9b1sgvX7vOfIB3q"
-          },
-          "A1": {
-            "AU": "https://buy.stripe.com/cNi5kDeWF2uWdjL3fyfIu0T",
-            "NZ": "https://buy.stripe.com/8x29AT15P2uWdjL17qfIu0U",
-            "NA": "https://buy.stripe.com/6oUbJ1dSBd9A93veYgfIu0V",
-            "EAS": "https://buy.stripe.com/6oUbJ17ud2uWenPeYgfIu0W",
-            "ASIA": "https://buy.stripe.com/aFadR96q93z0frTdUcfIu0X",
-            "ME": "https://buy.stripe.com/00w8wPaGpfhIdjLg2kfIu0Y"
-          }
-        },
-        "available": true
-      },
-      "image": "images/puddle-days-mwsmqwlg.jpg",
-      "thumb": "images/thumbs/puddle-days-mwsmqwlg.jpg",
-      "ratio": 1.2024,
-      "wm": 1,
-      "keywords": [
-        "rain",
-        "umbrella",
-        "children",
-        "puddles",
-        "gumboots",
-        "reflections",
-        "pink",
-        "purple"
       ]
     },
     {
