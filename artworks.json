@@ -4491,6 +4491,62 @@
         "park",
         "leaves"
       ]
+    },
+    {
+      "id": "lost-in-a-book",
+      "title": "Lost in a Book",
+      "theme": "others",
+      "size": "16 x 24 in · 41 x 61 cm Inspired by the artist Amy Judd",
+      "medium": "Acrylic on canvas",
+      "painted": "February 2023",
+      "remarks": "",
+      "sold": true,
+      "price": null,
+      "buyUrl": "",
+      "description": "",
+      "prints": {
+        "available": true,
+        "size": "",
+        "price": null,
+        "buyUrl": "",
+        "links": {}
+      },
+      "image": "images/lost-in-a-book-mx5847od.jpg",
+      "thumb": "images/thumbs/lost-in-a-book-mx5847od.jpg",
+      "keywords": [
+        "Book",
+        "woman",
+        "reading",
+        "cherry",
+        "blossom"
+      ],
+      "ratio": 0.6471,
+      "wm": 1
+    },
+    {
+      "id": "wings",
+      "title": "Wings",
+      "theme": "others",
+      "size": "20 x 24 in · 51 x 61 cm Inspired by the artist Amy Judd",
+      "medium": "Acrylic on canvas",
+      "painted": "October 2021",
+      "remarks": "",
+      "sold": true,
+      "price": null,
+      "buyUrl": "",
+      "description": "",
+      "prints": {
+        "available": true,
+        "size": "",
+        "price": null,
+        "buyUrl": "",
+        "links": {}
+      },
+      "image": "images/wings-mx5847od.jpg",
+      "thumb": "images/thumbs/wings-mx5847od.jpg",
+      "keywords": [],
+      "ratio": 0.7859,
+      "wm": 1
     }
   ],
   "text": {
