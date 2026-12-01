@@ -15,7 +15,7 @@
       "id": "together-by-the-water",
       "title": "Together by the Water",
       "theme": "signature",
-      "size": "28 x 20 in · 71 x 51 cm",
+      "size": "28 x 20 in · 71 x 51 cm Inspired by the artist Vickie Wade",
       "medium": "Acrylic on canvas",
       "painted": "September 2023",
       "remarks": "",
@@ -24,6 +24,7 @@
       "buyUrl": "",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
@@ -68,8 +69,7 @@
             "ASIA": "https://buy.stripe.com/9B6fZhbKtc5w6Vn2bufIt39",
             "ME": "https://buy.stripe.com/28E5kD6q99Xo5Rjg2kfIt3a"
           }
-        },
-        "available": true
+        }
       },
       "image": "images/together-by-the-water-mwsmqwlg.jpg",
       "thumb": "images/thumbs/together-by-the-water-mwsmqwlg.jpg",
