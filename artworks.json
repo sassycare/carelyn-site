@@ -835,6 +835,39 @@
       ]
     },
     {
+      "id": "puddle-days",
+      "title": "Puddle Days",
+      "theme": "signature",
+      "size": "24 x 20 in · 61 x 51 cm Inspired by the artist Vickie Wade",
+      "medium": "Acrylic on canvas",
+      "painted": "March 2023",
+      "remarks": "",
+      "sold": true,
+      "price": null,
+      "buyUrl": "",
+      "description": "",
+      "prints": {
+        "available": true,
+        "size": "",
+        "price": null,
+        "buyUrl": "",
+        "links": {}
+      },
+      "image": "images/puddle-days-mx46npeu.jpg",
+      "thumb": "images/thumbs/puddle-days-mx46npeu.jpg",
+      "keywords": [
+        "Rain",
+        "children",
+        "kids",
+        "girl",
+        "boy",
+        "water",
+        "umbrella"
+      ],
+      "ratio": 1.2114,
+      "wm": 1
+    },
+    {
       "id": "pastel-rain",
       "title": "Pastel Rain",
       "theme": "florals",
