@@ -995,10 +995,10 @@
       "buyUrl": "https://buy.stripe.com/bJe6oH29T8Tk93v2bufIt1T",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
-        "available": true,
         "links": {
           "A5": {
             "AU": "https://buy.stripe.com/6oUbJ129T5H81B32bufIC2p",
@@ -1042,9 +1042,9 @@
           }
         }
       },
-      "image": "images/garden-roses-mwsmqwlg.jpg",
-      "thumb": "images/thumbs/garden-roses-mwsmqwlg.jpg",
-      "ratio": 1.2143,
+      "image": "images/garden-roses-mx8ke6tp.jpg",
+      "thumb": "images/thumbs/garden-roses-mx8ke6tp.jpg",
+      "ratio": 1.2081,
       "wm": 1,
       "keywords": [
         "roses",
