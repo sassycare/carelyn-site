@@ -621,10 +621,10 @@
       "buyUrl": "https://buy.stripe.com/dRmdR97ud2uW0wZ6rKfIt1Q",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
-        "available": true,
         "links": {
           "A5": {
             "AU": "https://buy.stripe.com/14A4gz8yhc5w6Vn5nGfIC0R",
@@ -668,9 +668,9 @@
           }
         }
       },
-      "image": "images/wedding-day-mwsmqwlg.jpg",
-      "thumb": "images/thumbs/wedding-day-mwsmqwlg.jpg",
-      "ratio": 1.4423,
+      "image": "images/wedding-day-mxiudey3.jpg",
+      "thumb": "images/thumbs/wedding-day-mxiudey3.jpg",
+      "ratio": 1.5221,
       "framed": true,
       "wm": 1,
       "keywords": [
