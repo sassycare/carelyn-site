@@ -1,14 +1,17 @@
 {
   "banner": [
-    "together-by-the-water",
-    "by-the-lighthouse",
-    "autumn-piano",
-    "quiet-morning",
-    "moonrise",
-    "wedding-day",
-    "bantayan-island",
-    "behind-the-glass",
-    "kite-weather"
+    "kite-weather",
+    "puddle-days",
+    "afternoon-light",
+    "market-bouquet",
+    "the-road-home",
+    "city-reflections",
+    "sun-through-the-pines",
+    "lost-in-a-book",
+    "summer-fruit",
+    "rose-city",
+    "wings",
+    "rainy-window"
   ],
   "paintings": [
     {
@@ -24,10 +27,10 @@
       "buyUrl": "",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
-        "available": true,
         "links": {
           "A5": {
             "AU": "https://buy.stripe.com/fZu28r8yhglM6VncQ8fIB1v",
@@ -99,6 +102,7 @@
       "buyUrl": "",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
@@ -143,8 +147,7 @@
             "ASIA": "https://buy.stripe.com/9B63cv4i10mObbD03mfIt3D",
             "ME": "https://buy.stripe.com/eVq00j4i17PgdjL9DWfIt3E"
           }
-        },
-        "available": true
+        }
       },
       "image": "images/autumn-piano-mwsmqwlg.jpg",
       "thumb": "images/thumbs/autumn-piano-mwsmqwlg.jpg",
@@ -248,6 +251,7 @@
       "buyUrl": "https://buy.stripe.com/28E3cveWF3z02F79DWfIt1O",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
@@ -292,8 +296,7 @@
             "ASIA": "https://buy.stripe.com/bJe3cvcOx6Lc3Jb03mfIu0t",
             "ME": "https://buy.stripe.com/6oU4gzbKtglM2F72bufIu0u"
           }
-        },
-        "available": true
+        }
       },
       "image": "images/moonrise-mwsmqwlg.jpg",
       "thumb": "images/thumbs/moonrise-mwsmqwlg.jpg",
@@ -323,6 +326,7 @@
       "buyUrl": "",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
@@ -367,8 +371,7 @@
             "ASIA": "https://buy.stripe.com/dRmbJ15m5c5w3Jb4jCfIu1r",
             "ME": "https://buy.stripe.com/14AcN59Cl0mO93vbM4fIu1s"
           }
-        },
-        "available": true
+        }
       },
       "image": "images/by-the-lighthouse-mwsmqwlg.jpg",
       "thumb": "images/thumbs/by-the-lighthouse-mwsmqwlg.jpg",
@@ -397,6 +400,7 @@
       "buyUrl": "https://buy.stripe.com/cNicN5bKtd9AdjLdUcfIt1P",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
@@ -441,8 +445,7 @@
             "ASIA": "https://buy.stripe.com/6oUbJ1eWF6Lc5Rj9DWfIu1V",
             "ME": "https://buy.stripe.com/5kQeVdaGp5H8djLaI0fIu1W"
           }
-        },
-        "available": true
+        }
       },
       "image": "images/behind-the-glass-mwsmqwlg.jpg",
       "thumb": "images/thumbs/behind-the-glass-mwsmqwlg.jpg",
@@ -471,6 +474,7 @@
       "buyUrl": "",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
@@ -515,8 +519,7 @@
             "ASIA": "https://buy.stripe.com/eVqfZh01L2uW5RjaI0fIu2p",
             "ME": "https://buy.stripe.com/eVqdR929T1qSdjLbM4fIu2q"
           }
-        },
-        "available": true
+        }
       },
       "image": "images/quiet-morning-mwsmqwlg.jpg",
       "thumb": "images/thumbs/quiet-morning-mwsmqwlg.jpg",
@@ -546,6 +549,7 @@
       "buyUrl": "",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
@@ -590,8 +594,7 @@
             "ASIA": "https://buy.stripe.com/bJefZh6q90mO4Nf7vOfIu2T",
             "ME": "https://buy.stripe.com/3cI6oH6q95H87Zr2bufIu2U"
           }
-        },
-        "available": true
+        }
       },
       "image": "images/bantayan-island-mwsmqwlg.jpg",
       "thumb": "images/thumbs/bantayan-island-mwsmqwlg.jpg",
@@ -847,10 +850,10 @@
       "buyUrl": "",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
-        "available": true,
         "links": {
           "A5": {
             "AU": "https://buy.stripe.com/5kQ8wP8yh7PgbbDeYgfIB33",
@@ -1291,6 +1294,7 @@
       "buyUrl": "",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
@@ -1335,8 +1339,7 @@
             "ASIA": "https://buy.stripe.com/8x28wP01L5H8cfHdUcfIv3B",
             "ME": "https://buy.stripe.com/3cIdR97ud1qS1B317qfIv3C"
           }
-        },
-        "available": true
+        }
       },
       "image": "images/rainy-window-mwsmqwlg.jpg",
       "thumb": "images/thumbs/rainy-window-mwsmqwlg.jpg",
@@ -1439,6 +1442,7 @@
       "buyUrl": "",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
@@ -1483,8 +1487,7 @@
             "ASIA": "https://buy.stripe.com/fZu6oH15PfhIa7zbM4fIw0r",
             "ME": "https://buy.stripe.com/aFa7sL9Cl0mOfrT7vOfIw0s"
           }
-        },
-        "available": true
+        }
       },
       "image": "images/market-bouquet-mwsmqwlg.jpg",
       "thumb": "images/thumbs/market-bouquet-mwsmqwlg.jpg",
@@ -1587,6 +1590,7 @@
       "buyUrl": "",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
@@ -1631,8 +1635,7 @@
             "ASIA": "https://buy.stripe.com/cNi5kDbKt6Lc1B3bM4fIw1p",
             "ME": "https://buy.stripe.com/3cIeVd01Lb1sgvXcQ8fIw1q"
           }
-        },
-        "available": true
+        }
       },
       "image": "images/rose-city-mwsmqwlg.jpg",
       "thumb": "images/thumbs/rose-city-mwsmqwlg.jpg",
@@ -1736,6 +1739,7 @@
       "buyUrl": "",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
@@ -1780,8 +1784,7 @@
             "ASIA": "https://buy.stripe.com/3cI6oH6q90mO5Rj8zSfIw2n",
             "ME": "https://buy.stripe.com/bJeaEXdSB6Lc2F75nGfIw2o"
           }
-        },
-        "available": true
+        }
       },
       "image": "images/city-reflections-mwsmqwlg.jpg",
       "thumb": "images/thumbs/city-reflections-mwsmqwlg.jpg",
@@ -2256,6 +2259,7 @@
       "buyUrl": "",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
@@ -2300,8 +2304,7 @@
             "ASIA": "https://buy.stripe.com/bJe00j29T9Xo4Nf5nGfIx1D",
             "ME": "https://buy.stripe.com/cNidR915P9Xo5Rj5nGfIx1E"
           }
-        },
-        "available": true
+        }
       },
       "image": "images/the-road-home-mwsmqwlg.jpg",
       "thumb": "images/thumbs/the-road-home-mwsmqwlg.jpg",
@@ -2330,6 +2333,7 @@
       "buyUrl": "https://buy.stripe.com/3cIaEXeWF5H8cfH8zSfIt1Y",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
@@ -2374,8 +2378,7 @@
             "ASIA": "https://buy.stripe.com/7sYdR97udfhIdjLcQ8fIx27",
             "ME": "https://buy.stripe.com/7sY5kD9Cl2uW7ZraI0fIx28"
           }
-        },
-        "available": true
+        }
       },
       "image": "images/sun-through-the-pines-mwsmqwlg.jpg",
       "thumb": "images/thumbs/sun-through-the-pines-mwsmqwlg.jpg",
@@ -4178,6 +4181,7 @@
       "buyUrl": "https://buy.stripe.com/00w3cv9Cl8Tk2F76rKfIt2a",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
@@ -4222,8 +4226,7 @@
             "ASIA": "https://buy.stripe.com/3cI00j15P4D493v5nGfIA2j",
             "ME": "https://buy.stripe.com/8x200jaGpc5w2F7dUcfIA2k"
           }
-        },
-        "available": true
+        }
       },
       "image": "images/afternoon-light-mwsmqwlg.jpg",
       "thumb": "images/thumbs/afternoon-light-mwsmqwlg.jpg",
@@ -4252,6 +4255,7 @@
       "buyUrl": "",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
@@ -4296,8 +4300,7 @@
             "ASIA": "https://buy.stripe.com/dRmeVd8yh3z0frTg2kfIA2N",
             "ME": "https://buy.stripe.com/8x29AT15P6Lc1B3aI0fIA2O"
           }
-        },
-        "available": true
+        }
       },
       "image": "images/summer-fruit-mwsmqwlg.jpg",
       "thumb": "images/thumbs/summer-fruit-mwsmqwlg.jpg",
@@ -4546,10 +4549,10 @@
       "buyUrl": "",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
-        "available": true,
         "links": {
           "A5": {
             "AU": "https://buy.stripe.com/7sY3cv15PglM4Nf3fyfIG45",
@@ -4618,10 +4621,10 @@
       "buyUrl": "",
       "description": "",
       "prints": {
+        "available": true,
         "size": "",
         "price": null,
         "buyUrl": "",
-        "available": true,
         "links": {
           "A5": {
             "AU": "https://buy.stripe.com/aFabJ13dXfhI4NfcQ8fIH0l",
