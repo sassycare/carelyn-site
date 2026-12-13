@@ -13,7 +13,9 @@
   add(A, "navAvail", "Menu: Available", "Available");
   add(A, "navAbout", "Menu: About", "About");
   add(A, "navCommissions", "Menu: Commissions", "Commissions");
-  add(A, "artistName", "Your name (menu bar, big heading and footer)", () => S.artistName || "");
+  add(A, "artistName", "Your name (used anywhere not listed separately, e.g. search engines)", () => S.artistName || "");
+  add(A, "nameMenu", "Your name in the menu bar", () => S.artistName || "", {hint: "Leave empty to use “Your name” above."});
+  add(A, "nameHeading", "Your name as the big heading at the top", () => S.artistName || "", {hint: "Leave empty to use “Your name” above."});
   add(A, "theme", "Line under your name", "Quiet moments, vivid colour.");
   add(A, "tagline", "Short description", () => S.tagline || "", {multi: true});
   add(A, "bannerNote", "Sentence under the cover banner", "Children and families, seen from behind, looking out at the sea, the rain and the moon. Come and sit beside them.", {multi: true});
@@ -147,7 +149,8 @@
   add(F, "instagram", "Instagram name (without the @)", () => S.instagram || "");
   add(F, "igText", "Instagram link wording", "@{instagram}");
   add(F, "mailText", "Email link wording", "Email");
-  add(F, "footerCopy", "Footer line", "© {year} {artistName}. {location}.", {hint: "{year} is always the current year."});
+  add(F, "nameFooter", "Your name in the footer", () => S.artistName || "", {hint: "Fills in {nameFooter} in the footer line below. Leave empty to use “Your name”."});
+  add(F, "footerCopy", "Footer line", "© {year} {nameFooter}. {location}.", {hint: "{year} is always the current year; {nameFooter} is your name in the footer."});
 
   const H = "Painting pop-up and cards";
   add(H, "lblMedium", "Label: medium", "Medium");

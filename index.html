@@ -331,7 +331,7 @@ dt{color:var(--soft)} dd{margin:0}
 <body>
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#top" data-tx="artistName">Carelyn Madaschi</a>
+    <a class="brand" href="#top" data-tx="nameMenu">Carelyn Madaschi</a>
     <nav aria-label="Main">
       <a href="#work" data-tx="navWork">Work</a>
       <a href="#available" id="navAvail" data-tx="navAvail">Available</a>
@@ -345,7 +345,7 @@ dt{color:var(--soft)} dd{margin:0}
 <main id="top">
   <noscript><div class="wrap" style="padding-top:40px"><h1>Carelyn Madaschi</h1><p>Original acrylic paintings, prints and commissions from Bowral, NSW. Quiet moments, vivid colour.</p><p>Carelyn Madaschi is an emerging contemporary artist based in Bowral, New South Wales, painting in layered acrylic with a palette knife. Her signature style shows children and families seen from behind, looking out at the sea, the rain and the moon.</p><p>This website needs JavaScript to show the paintings. You can also see Carelyn's work on Instagram: <a href="https://instagram.com/sassycare_art">@sassycare_art</a>.</p></div></noscript>
   <div class="wrap intro" id="intro">
-    <h1 data-tx="artistName">Carelyn Madaschi</h1>
+    <h1 data-tx="nameHeading">Carelyn Madaschi</h1>
     <div>
       <p class="theme" data-tx="theme">Quiet moments, vivid colour.</p>
       <p class="sub" data-tx="tagline"></p>
@@ -487,8 +487,8 @@ dt{color:var(--soft)} dd{margin:0}
     roomScaleFramed:"Shown to scale. This painting is {size}, or {framed} in this frame.", roomReset:"Put it back",
     roomFrame:"Frame", frameNone:"None", frameWhite:"White", frameNatural:"Natural", frameBlack:"Black",
     roomThick:"Thickness", thickThin:"Thin", thickMedium:"Medium", thickThick:"Thick", roomRef_lounge:"The door is about 2 m tall.", roomRef_sofa:"The sofa is about 1.8 m wide.", roomRef_sideboard:"The cabinet is about 1 m wide.", roomRef_plants:"The pots are about 38 cm across.", roomRef_yellow:"The bench is about 1.2 m long.", roomRef_nook:"The table is about 80 cm wide.", roomRef_bedroom:"The bedside table is about 55 cm wide." }).forEach(([k, d]) => { if(!DEFS[k]) DEFS[k] = { k: k, def: d }; });
-  const raw = k => { const o = OV[k]; if(typeof o === "string" && o.trim()) return o; const d = DEFS[k] && DEFS[k].def; return typeof d === "function" ? d() : (d == null ? "" : d); };
-  const tx = (k, extra) => { const v = Object.assign({ year: new Date().getFullYear(), artistName: raw("artistName"), location: raw("location"), shipsTo: raw("shipsTo"), instagram: raw("instagram") }, extra || {}); return raw(k).replace(/\{(\w+)\}/g, (m, n) => v[n] === undefined ? m : v[n]); };
+  const raw = k => { const o = OV[k]; if(typeof o === "string" && o.trim()) return o; if(k === "nameMenu" || k === "nameHeading" || k === "nameFooter") return raw("artistName"); const d = DEFS[k] && DEFS[k].def; return typeof d === "function" ? d() : (d == null ? "" : d); };
+  const tx = (k, extra) => { const v = Object.assign({ year: new Date().getFullYear(), artistName: raw("artistName"), nameFooter: raw("nameFooter"), location: raw("location"), shipsTo: raw("shipsTo"), instagram: raw("instagram") }, extra || {}); return raw(k).replace(/\{(\w+)\}/g, (m, n) => v[n] === undefined ? m : v[n]); };
   const hasPrints = a => a.prints && a.prints.available;
   /* ---------- shipping regions: the visitor picks where it's posted to; each region has its own Stripe link ---------- */
   const REGIONS = [{"id":"AU","name":"Australia","countries":["AU"]},{"id":"NZ","name":"New Zealand","countries":["NZ"]},{"id":"NA","name":"US & Canada","countries":["US","CA"]},{"id":"EAS","name":"Europe, Africa & South America","countries":["AD","AL","AT","BA","BE","BG","CH","CY","CZ","DE","DK","EE","ES","FI","FO","FR","GB","GG","GI","GR","HR","HU","IE","IM","IS","IT","JE","LI","LT","LU","LV","MC","MD","ME","MK","MT","NL","NO","PL","PT","RO","RS","SE","SI","SK","SM","UA","VA","XK","AO","BF","BI","BJ","BW","CD","CF","CG","CI","CM","CV","DJ","DZ","EG","ER","ET","GA","GH","GM","GN","GQ","GW","KE","KM","LR","LS","LY","MA","MG","ML","MR","MU","MW","MZ","NA","NE","NG","RE","RW","SC","SH","SL","SN","SO","SS","ST","SZ","TD","TG","TN","TZ","UG","YT","ZA","ZM","ZW","AR","BO","BR","CL","CO","EC","FK","GF","GY","PE","PY","SR","UY","VE"]},{"id":"ASIA","name":"Asia","countries":["AF","BD","BN","BT","CN","HK","ID","IN","JP","KG","KH","KR","KZ","LA","LK","MM","MN","MO","MV","MY","NP","PH","PK","SG","TH","TJ","TL","TM","TW","UZ","VN"]},{"id":"ME","name":"Middle East","countries":["AE","BH","IL","IQ","JO","KW","LB","OM","PS","QA","SA","TR","YE"]}];
