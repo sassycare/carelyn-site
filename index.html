@@ -81,7 +81,7 @@ nav{display:flex;gap:clamp(18px,3vw,36px);font-size:.95rem}
 nav a{text-decoration:none;color:var(--soft)} nav a:hover{color:var(--ink)}
 
 .intro{padding-top:clamp(20px,4vw,48px);padding-bottom:clamp(24px,3.5vw,44px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(16px,5vw,80px);align-items:end}
-.intro h1{font-family:var(--serif);font-weight:300;font-size:clamp(2.6rem,6vw,4.6rem);line-height:1;margin:0;letter-spacing:-.012em}
+.intro h1{font-family:var(--serif);font-weight:300;font-size:clamp(2.6rem,6vw,4.6rem);line-height:1;margin:0;letter-spacing:-.012em;white-space:nowrap;min-width:0}
 .intro .theme{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(1.35rem,2.4vw,1.8rem);line-height:1.2;margin:0 0 .35em}
 .intro .sub{margin:0;color:var(--soft);max-width:38ch}
 .link{display:inline-block;font-size:.98rem;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px}
@@ -529,6 +529,16 @@ dt{color:var(--soft)} dd{margin:0}
   const origLink = (a, R) => (a.buyLinks && a.buyLinks[R]) || (R === "AU" ? a.buyUrl || "" : "");
   const printLink = (a, z, R) => { const l = ((a.prints || {}).links || {})[z.id]; return typeof l === "string" ? (R === "AU" ? l : "") : (l && l[R]) || ""; };
 
+  // The big heading always stays on one line: it starts at its normal size and shrinks only as much as it must to fit
+  function fitH1(){
+    const h = document.querySelector(".intro h1"); if(!h) return;
+    h.style.fontSize = "";
+    const w = h.clientWidth, need = h.scrollWidth; if(!w || need <= w) return;
+    h.style.fontSize = Math.max(14, Math.floor(parseFloat(getComputedStyle(h).fontSize) * w / need * 0.98)) + "px";
+  }
+  let fitT = 0;
+  addEventListener("resize", () => { cancelAnimationFrame(fitT); fitT = requestAnimationFrame(fitH1); });
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(fitH1);
   function applyStatic(){
     ["artistName", "tagline", "location", "email", "instagram", "shipsTo"].forEach(k => { if(DEFS[k]) S[k] = raw(k); });
     if(DEFS.bio) S.bio = raw("bio").split(/\n\s*\n/).map(p => p.trim()).filter(Boolean);
@@ -545,7 +555,7 @@ dt{color:var(--soft)} dd{margin:0}
     if(DEFS.pageTitle) document.title = tx("pageTitle");
     T.forEach(t => { if(DEFS["group_" + t.id + "_label"]){ t.label = tx("group_" + t.id + "_label"); t.blurb = tx("group_" + t.id + "_blurb"); themeLabel[t.id] = t.label; } });
   }
-  applyStatic();
+  applyStatic(); fitH1();
 
   // Optional About photo: uploaded from admin.html as images/about.jpg
   const ap = new Image();
@@ -602,7 +612,7 @@ dt{color:var(--soft)} dd{margin:0}
     return a.price ? `<span>${money(a.price)}</span>` : (hasPrints(a) ? `<span>${esc(tx("cardPrints"))}</span>` : `<span>${esc(tx("cardAvailable"))}</span>`);
   };
 
-  applyStatic();
+  applyStatic(); fitH1();
 
   // Banner: the paintings marked featured, in the order set by BANNER_ORDER (else data order)
   const order = window.BANNER_ORDER || [];
