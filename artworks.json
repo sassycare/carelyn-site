@@ -1509,8 +1509,8 @@
       "medium": "Acrylic on canvas",
       "painted": "August 2025",
       "remarks": "",
-      "sold": true,
-      "price": null,
+      "sold": false,
+      "price": 485,
       "buyUrl": "",
       "description": "",
       "prints": {
